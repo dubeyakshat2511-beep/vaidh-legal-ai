@@ -3,8 +3,8 @@
     "mode": "uncached_baseline",
     "requests": 20,
     "cache_hits": 0,
-    "total_time_ms": 1598.21,
-    "avg_ms_per_request": 79.91,
+    "total_time_ms": 1948.59,
+    "avg_ms_per_request": 97.43,
     "peak_ram_mb": 19.56,
     "recall_at_5": 1.0,
     "mrr_at_5": 0.8833
@@ -13,8 +13,8 @@
     "mode": "scoped_cache_on",
     "requests": 20,
     "cache_hits": 10,
-    "total_time_ms": 896.09,
-    "avg_ms_per_request": 44.8,
+    "total_time_ms": 999.36,
+    "avg_ms_per_request": 49.97,
     "peak_ram_mb": 19.56,
     "recall_at_5": 1.0,
     "mrr_at_5": 0.8833
