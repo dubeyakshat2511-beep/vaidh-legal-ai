@@ -21,7 +21,7 @@ python src/task3_train_reranker.py
 python src/task4_part1_compare.py
 python src/task5_dependability.py
 streamlit run app.py
-
+```
 Limitations & Notes
 CPU constraint: Heavy LLMs/embeddings were skipped to keep execution fast and private on 8 GB RAM; this trades off some deep paraphrasing for speed and deterministic accuracy.
 
