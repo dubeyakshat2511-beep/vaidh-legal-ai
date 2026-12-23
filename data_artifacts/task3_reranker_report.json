@@ -1,0 +1,340 @@
+{
+  "total_pairs": 72,
+  "train_pairs": 54,
+  "val_pairs": 18,
+  "selected_model": "config_b",
+  "validation": {
+    "config_a": {
+      "mrr_at_5": 0.8333,
+      "accuracy": 0.7222
+    },
+    "config_b": {
+      "mrr_at_5": 1.0,
+      "accuracy": 0.7222
+    }
+  },
+  "public_eval_top20_rerank": {
+    "hybrid_original": {
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.8833
+    },
+    "config_a": {
+      "recall_at_5": 0.1,
+      "mrr_at_5": 0.0333
+    },
+    "config_b": {
+      "recall_at_5": 0.3,
+      "mrr_at_5": 0.175
+    }
+  },
+  "checkpoints": [
+    "data_artifacts\\reranker_config_a.joblib",
+    "data_artifacts\\reranker_config_b.joblib"
+  ],
+  "per_query": [
+    {
+      "query_id": "Q01",
+      "pool_size": 20,
+      "hybrid_top5": [
+        "sc-26aa2adfaf277f30",
+        "sc-2438a5933b0f5db1",
+        "sc-796c056cd27c4167",
+        "sc-7e4e483983b04ca5",
+        "sc-8fcec41b4f558d04"
+      ],
+      "config_a_top5": [
+        "sc-03d72be4fab2889e",
+        "sc-f779aac6b4d00d4a",
+        "sc-8dc1834aef48911f",
+        "sc-eca0bff456758075",
+        "sc-c99fe723734e332b"
+      ],
+      "config_b_top5": [
+        "sc-26aa2adfaf277f30",
+        "sc-03d72be4fab2889e",
+        "sc-f779aac6b4d00d4a",
+        "sc-8dc1834aef48911f",
+        "sc-eca0bff456758075"
+      ],
+      "hybrid_r5": 1.0,
+      "hybrid_mrr5": 0.3333,
+      "config_a_r5": 0.0,
+      "config_a_mrr5": 0.0,
+      "config_b_r5": 0.0,
+      "config_b_mrr5": 0.0
+    },
+    {
+      "query_id": "Q02",
+      "pool_size": 20,
+      "hybrid_top5": [
+        "sc-7e4e483983b04ca5",
+        "sc-26aa2adfaf277f30",
+        "sc-796c056cd27c4167",
+        "sc-2438a5933b0f5db1",
+        "sc-8fcec41b4f558d04"
+      ],
+      "config_a_top5": [
+        "sc-f779aac6b4d00d4a",
+        "sc-da665960dda3434a",
+        "sc-1da184e935e6e527",
+        "sc-12c2883efa0b77c4",
+        "sc-1b274f17b9d58518"
+      ],
+      "config_b_top5": [
+        "sc-26aa2adfaf277f30",
+        "sc-1da184e935e6e527",
+        "sc-f779aac6b4d00d4a",
+        "sc-2b81e6d39b3451b3",
+        "sc-da665960dda3434a"
+      ],
+      "hybrid_r5": 1.0,
+      "hybrid_mrr5": 1.0,
+      "config_a_r5": 0.0,
+      "config_a_mrr5": 0.0,
+      "config_b_r5": 0.0,
+      "config_b_mrr5": 0.0
+    },
+    {
+      "query_id": "Q03",
+      "pool_size": 20,
+      "hybrid_top5": [
+        "sc-2438a5933b0f5db1",
+        "sc-26aa2adfaf277f30",
+        "sc-7e4e483983b04ca5",
+        "sc-796c056cd27c4167",
+        "sc-12cb93e0f0bcbd28"
+      ],
+      "config_a_top5": [
+        "sc-f779aac6b4d00d4a",
+        "sc-1efc9b85b708eafe",
+        "sc-da665960dda3434a",
+        "sc-4c4284c9c3e39208",
+        "sc-12c2883efa0b77c4"
+      ],
+      "config_b_top5": [
+        "sc-c99fe723734e332b",
+        "sc-1efc9b85b708eafe",
+        "sc-26aa2adfaf277f30",
+        "sc-da665960dda3434a",
+        "sc-f779aac6b4d00d4a"
+      ],
+      "hybrid_r5": 1.0,
+      "hybrid_mrr5": 1.0,
+      "config_a_r5": 0.0,
+      "config_a_mrr5": 0.0,
+      "config_b_r5": 0.0,
+      "config_b_mrr5": 0.0
+    },
+    {
+      "query_id": "Q04",
+      "pool_size": 20,
+      "hybrid_top5": [
+        "sc-efbf193a24e75f12",
+        "sc-ab2a746e4d3deaf9",
+        "sc-d49d61fc4803b680",
+        "sc-7eef5ddd467efa71",
+        "sc-c99fe723734e332b"
+      ],
+      "config_a_top5": [
+        "sc-f779aac6b4d00d4a",
+        "sc-d3ea0c802db5c7b7",
+        "sc-1efc9b85b708eafe",
+        "sc-8b9e5a05744ade23",
+        "sc-da665960dda3434a"
+      ],
+      "config_b_top5": [
+        "sc-d3ea0c802db5c7b7",
+        "sc-1efc9b85b708eafe",
+        "sc-da665960dda3434a",
+        "sc-efbf193a24e75f12",
+        "sc-c99fe723734e332b"
+      ],
+      "hybrid_r5": 1.0,
+      "hybrid_mrr5": 1.0,
+      "config_a_r5": 0.0,
+      "config_a_mrr5": 0.0,
+      "config_b_r5": 1.0,
+      "config_b_mrr5": 0.25
+    },
+    {
+      "query_id": "Q05",
+      "pool_size": 20,
+      "hybrid_top5": [
+        "sc-4c4284c9c3e39208",
+        "sc-d49d61fc4803b680",
+        "sc-2438a5933b0f5db1",
+        "sc-f779aac6b4d00d4a",
+        "sc-cda23a965265eca6"
+      ],
+      "config_a_top5": [
+        "sc-f779aac6b4d00d4a",
+        "sc-1efc9b85b708eafe",
+        "sc-8b9e5a05744ade23",
+        "sc-52db978f071281c1",
+        "sc-8dc1834aef48911f"
+      ],
+      "config_b_top5": [
+        "sc-1efc9b85b708eafe",
+        "sc-8b9e5a05744ade23",
+        "sc-51146cb6f2d4a901",
+        "sc-f779aac6b4d00d4a",
+        "sc-8fcec41b4f558d04"
+      ],
+      "hybrid_r5": 1.0,
+      "hybrid_mrr5": 1.0,
+      "config_a_r5": 0.0,
+      "config_a_mrr5": 0.0,
+      "config_b_r5": 0.0,
+      "config_b_mrr5": 0.0
+    },
+    {
+      "query_id": "Q06",
+      "pool_size": 20,
+      "hybrid_top5": [
+        "sc-abaf0e20b5b849c1",
+        "sc-d49d61fc4803b680",
+        "sc-ab2a746e4d3deaf9",
+        "sc-f779aac6b4d00d4a",
+        "sc-b054af6aaabcea54"
+      ],
+      "config_a_top5": [
+        "sc-1efc9b85b708eafe",
+        "sc-f779aac6b4d00d4a",
+        "sc-8dc1834aef48911f",
+        "sc-4c4284c9c3e39208",
+        "sc-45e5c37cca63743f"
+      ],
+      "config_b_top5": [
+        "sc-a9e3f6921f99decc",
+        "sc-f9bbfd4e011b6326",
+        "sc-8dc1834aef48911f",
+        "sc-4c4284c9c3e39208",
+        "sc-2a0201a6338e4e2f"
+      ],
+      "hybrid_r5": 1.0,
+      "hybrid_mrr5": 1.0,
+      "config_a_r5": 0.0,
+      "config_a_mrr5": 0.0,
+      "config_b_r5": 0.0,
+      "config_b_mrr5": 0.0
+    },
+    {
+      "query_id": "Q07",
+      "pool_size": 20,
+      "hybrid_top5": [
+        "sc-8fcec41b4f558d04",
+        "sc-03d72be4fab2889e",
+        "sc-e81b93f8b137786f",
+        "sc-e091b892fd595c25",
+        "sc-eca0bff456758075"
+      ],
+      "config_a_top5": [
+        "sc-b0097b6454de8926",
+        "sc-03d72be4fab2889e",
+        "sc-f779aac6b4d00d4a",
+        "sc-8b9e5a05744ade23",
+        "sc-e81b93f8b137786f"
+      ],
+      "config_b_top5": [
+        "sc-e81b93f8b137786f",
+        "sc-b0097b6454de8926",
+        "sc-f779aac6b4d00d4a",
+        "sc-03d72be4fab2889e",
+        "sc-8b9e5a05744ade23"
+      ],
+      "hybrid_r5": 1.0,
+      "hybrid_mrr5": 1.0,
+      "config_a_r5": 0.0,
+      "config_a_mrr5": 0.0,
+      "config_b_r5": 0.0,
+      "config_b_mrr5": 0.0
+    },
+    {
+      "query_id": "Q08",
+      "pool_size": 20,
+      "hybrid_top5": [
+        "sc-cda23a965265eca6",
+        "sc-f779aac6b4d00d4a",
+        "sc-4c4284c9c3e39208",
+        "sc-d49d61fc4803b680",
+        "sc-2438a5933b0f5db1"
+      ],
+      "config_a_top5": [
+        "sc-f779aac6b4d00d4a",
+        "sc-1efc9b85b708eafe",
+        "sc-e81b93f8b137786f",
+        "sc-52db978f071281c1",
+        "sc-8dc1834aef48911f"
+      ],
+      "config_b_top5": [
+        "sc-1efc9b85b708eafe",
+        "sc-e81b93f8b137786f",
+        "sc-f779aac6b4d00d4a",
+        "sc-52db978f071281c1",
+        "sc-8dc1834aef48911f"
+      ],
+      "hybrid_r5": 1.0,
+      "hybrid_mrr5": 1.0,
+      "config_a_r5": 0.0,
+      "config_a_mrr5": 0.0,
+      "config_b_r5": 0.0,
+      "config_b_mrr5": 0.0
+    },
+    {
+      "query_id": "Q09",
+      "pool_size": 3,
+      "hybrid_top5": [
+        "statute-contract-extract",
+        "statute-arbitration-extract",
+        "statute-limitation-extract"
+      ],
+      "config_a_top5": [
+        "statute-limitation-extract",
+        "statute-arbitration-extract",
+        "statute-contract-extract"
+      ],
+      "config_b_top5": [
+        "statute-limitation-extract",
+        "statute-contract-extract",
+        "statute-arbitration-extract"
+      ],
+      "hybrid_r5": 1.0,
+      "hybrid_mrr5": 1.0,
+      "config_a_r5": 1.0,
+      "config_a_mrr5": 0.3333,
+      "config_b_r5": 1.0,
+      "config_b_mrr5": 0.5
+    },
+    {
+      "query_id": "Q10",
+      "pool_size": 20,
+      "hybrid_top5": [
+        "sc-d49d61fc4803b680",
+        "sc-ab2a746e4d3deaf9",
+        "sc-abaf0e20b5b849c1",
+        "sc-cda23a965265eca6",
+        "sc-efbf193a24e75f12"
+      ],
+      "config_a_top5": [
+        "sc-9675015a9a3e2793",
+        "sc-f779aac6b4d00d4a",
+        "sc-fb51913248bb8089",
+        "sc-4c4284c9c3e39208",
+        "sc-cfa7f5bb44d427fb"
+      ],
+      "config_b_top5": [
+        "sc-efbf193a24e75f12",
+        "sc-2844eb1ef658b157",
+        "sc-f779aac6b4d00d4a",
+        "sc-ab2a746e4d3deaf9",
+        "sc-4c4284c9c3e39208"
+      ],
+      "hybrid_r5": 1.0,
+      "hybrid_mrr5": 0.5,
+      "config_a_r5": 0.0,
+      "config_a_mrr5": 0.0,
+      "config_b_r5": 1.0,
+      "config_b_mrr5": 1.0
+    }
+  ]
+}

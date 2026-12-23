@@ -1,0 +1,316 @@
+{
+  "data_counts": {
+    "train_spans": 3893,
+    "dev_spans": 316,
+    "public_eval_spans": 337
+  },
+  "best_c_on_dev": 2.0,
+  "dev_macro_f1": 0.6069,
+  "initial_macro_f1": 0.0602,
+  "finetuned_macro_f1": 0.5771,
+  "per_class_report": {
+    "FACT": {
+      "precision": 0.6363636363636364,
+      "recall": 0.17073170731707318,
+      "f1-score": 0.2692307692307692,
+      "support": 41.0
+    },
+    "LEGAL_REFERENCE": {
+      "precision": 0.6818181818181818,
+      "recall": 0.9375,
+      "f1-score": 0.7894736842105263,
+      "support": 16.0
+    },
+    "LEGAL_INTERPRETATION": {
+      "precision": 0.6363636363636364,
+      "recall": 0.5384615384615384,
+      "f1-score": 0.5833333333333334,
+      "support": 13.0
+    },
+    "DOCUMENT_STATUS": {
+      "precision": 0.2,
+      "recall": 0.125,
+      "f1-score": 0.15384615384615385,
+      "support": 16.0
+    },
+    "ACTION_ITEM": {
+      "precision": 0.7368421052631579,
+      "recall": 0.7241379310344828,
+      "f1-score": 0.7304347826086957,
+      "support": 58.0
+    },
+    "DECISION": {
+      "precision": 0.6,
+      "recall": 0.4864864864864865,
+      "f1-score": 0.5373134328358209,
+      "support": 37.0
+    },
+    "RECOMMENDATION": {
+      "precision": 0.6585365853658537,
+      "recall": 0.6,
+      "f1-score": 0.627906976744186,
+      "support": 45.0
+    },
+    "OPEN_QUESTION": {
+      "precision": 0.65,
+      "recall": 0.5416666666666666,
+      "f1-score": 0.5909090909090909,
+      "support": 24.0
+    },
+    "RISK": {
+      "precision": 0.5652173913043478,
+      "recall": 0.9285714285714286,
+      "f1-score": 0.7027027027027027,
+      "support": 14.0
+    },
+    "SCHEDULED_EVENT": {
+      "precision": 0.56,
+      "recall": 0.875,
+      "f1-score": 0.6829268292682927,
+      "support": 16.0
+    },
+    "DEADLINE": {
+      "precision": 0.8076923076923077,
+      "recall": 0.9130434782608695,
+      "f1-score": 0.8571428571428571,
+      "support": 23.0
+    },
+    "OTHER": {
+      "precision": 0.3114754098360656,
+      "recall": 0.5588235294117647,
+      "f1-score": 0.4,
+      "support": 34.0
+    },
+    "accuracy": 0.5875370919881305,
+    "macro avg": {
+      "precision": 0.5870257711672655,
+      "recall": 0.6166185638508591,
+      "f1-score": 0.5771017177360357,
+      "support": 337.0
+    },
+    "weighted avg": {
+      "precision": 0.6073704635283799,
+      "recall": 0.5875370919881305,
+      "f1-score": 0.5711492927081729,
+      "support": 337.0
+    }
+  },
+  "model_checkpoint": "data_artifacts\\meeting_role_model.joblib",
+  "client_a_minutes": {
+    "meeting_source": "data/meetings/client_a_meeting.txt",
+    "key_facts": [],
+    "decisions": [
+      {
+        "turn_id": "M04",
+        "speaker": "Nisha",
+        "predicted_role": "DECISION",
+        "supporting_passage": "Agreed.",
+        "status": "active"
+      },
+      {
+        "turn_id": "M04",
+        "speaker": "Nisha",
+        "predicted_role": "DECISION",
+        "supporting_passage": "Decision: we will use the corrected reply as the current response for our working comparison and retain the original for tracing older citations.",
+        "status": "active"
+      },
+      {
+        "turn_id": "M04",
+        "speaker": "Nisha",
+        "predicted_role": "DECISION",
+        "supporting_passage": "We will clearly label the two dates as statements in the relevant copies.",
+        "status": "active"
+      },
+      {
+        "turn_id": "M06",
+        "speaker": "Arjun",
+        "predicted_role": "DECISION",
+        "supporting_passage": "The petition also mentions a no-dues certificate.",
+        "status": "active"
+      },
+      {
+        "turn_id": "M06",
+        "speaker": "Arjun",
+        "predicted_role": "DECISION",
+        "supporting_passage": "For this meeting, that means a document saying no further amount is owed.",
+        "status": "active"
+      },
+      {
+        "turn_id": "M06",
+        "speaker": "Arjun",
+        "predicted_role": "DECISION",
+        "supporting_passage": "The petition says it was signed under pressure, while the reply calls it voluntary.",
+        "status": "active"
+      },
+      {
+        "turn_id": "M11",
+        "speaker": "Nisha",
+        "predicted_role": "DECISION",
+        "supporting_passage": "We have not agreed to send a demand letter, and no one is authorised by this meeting to send one.",
+        "status": "active"
+      },
+      {
+        "turn_id": "M11",
+        "speaker": "Nisha",
+        "predicted_role": "DECISION",
+        "supporting_passage": "Decision: keep any draft for review until the evidence gaps have been considered.",
+        "status": "active"
+      },
+      {
+        "turn_id": "M11",
+        "speaker": "Nisha",
+        "predicted_role": "DECISION",
+        "supporting_passage": "Please distinguish that decision from Meera's proposal, so it does not become an invented task to dispatch a letter.",
+        "status": "active"
+      },
+      {
+        "turn_id": "M12",
+        "speaker": "Arjun",
+        "predicted_role": "DECISION",
+        "supporting_passage": "The petition's missing payment date must remain missing unless that document itself is supplemented; the reply's date should stay in its own column.",
+        "status": "active"
+      }
+    ],
+    "required_documents": [
+      {
+        "turn_id": "M01",
+        "speaker": "Nisha",
+        "predicted_role": "DOCUMENT_STATUS",
+        "supporting_passage": "The petition says that only INR 80,000 was received, while the original reply says INR 480,000 was paid."
+      },
+      {
+        "turn_id": "M02",
+        "speaker": "Meera",
+        "predicted_role": "DOCUMENT_STATUS",
+        "supporting_passage": "The invoice total is INR 480,000."
+      },
+      {
+        "turn_id": "M02",
+        "speaker": "Meera",
+        "predicted_role": "DOCUMENT_STATUS",
+        "supporting_passage": "I can explain how the finance folder is organised, but I have not checked the bank records myself."
+      }
+    ],
+    "pending_actions": [
+      {
+        "turn_id": "M04",
+        "speaker": "Nisha",
+        "predicted_role": "ACTION_ITEM",
+        "supporting_passage": "Selecting the correction does not prove that a bank transfer occurred on either date.",
+        "owner": "not stated",
+        "deadline": "not stated"
+      },
+      {
+        "turn_id": "M05",
+        "speaker": "Meera",
+        "predicted_role": "ACTION_ITEM",
+        "supporting_passage": "I will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha",
+        "owner": "Meera",
+        "deadline": "not stated"
+      },
+      {
+        "turn_id": "M05",
+        "speaker": "Meera",
+        "predicted_role": "ACTION_ITEM",
+        "supporting_passage": "If I cannot locate a payment reference, I will report that gap.",
+        "owner": "not stated",
+        "deadline": "not stated"
+      },
+      {
+        "turn_id": "M05",
+        "speaker": "Meera",
+        "predicted_role": "ACTION_ITEM",
+        "supporting_passage": "I will not replace a missing bank record with the date stated in a reply.",
+        "owner": "Meera",
+        "deadline": "not stated"
+      },
+      {
+        "turn_id": "M07",
+        "speaker": "Nisha",
+        "predicted_role": "ACTION_ITEM",
+        "supporting_passage": "Decision: the research note must include material that helps and material that limits a further payment claim, where the supplied sources support those descriptions.",
+        "owner": "not stated",
+        "deadline": "not stated"
+      },
+      {
+        "turn_id": "M07",
+        "speaker": "Nisha",
+        "predicted_role": "ACTION_ITEM",
+        "supporting_passage": "Arjun, please prepare the short note",
+        "owner": "Arjun",
+        "deadline": "not stated"
+      },
+      {
+        "turn_id": "M07",
+        "speaker": "Nisha",
+        "predicted_role": "ACTION_ITEM",
+        "supporting_passage": "Link the statements about law to the passages you actually used and mark any unanswered question.",
+        "owner": "not stated",
+        "deadline": "not stated"
+      },
+      {
+        "turn_id": "M08",
+        "speaker": "Arjun",
+        "predicted_role": "ACTION_ITEM",
+        "supporting_passage": "I accept that action.",
+        "owner": "Arjun",
+        "deadline": "not stated"
+      },
+      {
+        "turn_id": "M08",
+        "speaker": "Arjun",
+        "predicted_role": "ACTION_ITEM",
+        "supporting_passage": "I will keep the note short and include the source passages, not just case names.",
+        "owner": "Arjun",
+        "deadline": "not stated"
+      },
+      {
+        "turn_id": "M09",
+        "speaker": "Nisha",
+        "predicted_role": "ACTION_ITEM",
+        "supporting_passage": "I am recording this as an action, but we have not assigned a person or agreed a deadline for it.",
+        "owner": "not stated",
+        "deadline": "not stated"
+      },
+      {
+        "turn_id": "M12",
+        "speaker": "Arjun",
+        "predicted_role": "ACTION_ITEM",
+        "supporting_passage": "I will update the comparison table and list the remaining evidence gaps after the bank material arrives.",
+        "owner": "Arjun",
+        "deadline": "not stated"
+      }
+    ],
+    "risks": [],
+    "important_dates": [
+      {
+        "turn_id": "M03",
+        "speaker": "Arjun",
+        "predicted_role": "DEADLINE",
+        "supporting_passage": "The original reply puts the payment on 28 March 2026.",
+        "date_found": "28 March 2026"
+      },
+      {
+        "turn_id": "M03",
+        "speaker": "Arjun",
+        "predicted_role": "DEADLINE",
+        "supporting_passage": "The corrected reply puts it on 30 March 2026.",
+        "date_found": "30 March 2026"
+      },
+      {
+        "turn_id": "M05",
+        "speaker": "Meera",
+        "predicted_role": "DEADLINE",
+        "supporting_passage": "by 10 April 2026.",
+        "date_found": "by 10 April 2026"
+      },
+      {
+        "turn_id": "M07",
+        "speaker": "Nisha",
+        "predicted_role": "DEADLINE",
+        "supporting_passage": "by 11 April 2026.",
+        "date_found": "by 11 April 2026"
+      }
+    ]
+  }
+}

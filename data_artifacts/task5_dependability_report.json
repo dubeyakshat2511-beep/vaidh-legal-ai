@@ -1,0 +1,76 @@
+{
+  "benchmark_before": {
+    "mode": "uncached_baseline",
+    "requests": 20,
+    "cache_hits": 0,
+    "total_time_ms": 1598.21,
+    "avg_ms_per_request": 79.91,
+    "peak_ram_mb": 19.56,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.8833
+  },
+  "benchmark_after": {
+    "mode": "scoped_cache_on",
+    "requests": 20,
+    "cache_hits": 10,
+    "total_time_ms": 896.09,
+    "avg_ms_per_request": 44.8,
+    "peak_ram_mb": 19.56,
+    "recall_at_5": 1.0,
+    "mrr_at_5": 0.8833
+  },
+  "client_isolation": {
+    "active_client": "matter-b",
+    "visible_items": [
+      "statute-contract-extract"
+    ],
+    "leaks_detected": 0,
+    "blocked_items": [
+      "A-CEDAR-741",
+      "client_a_meeting.txt",
+      "client_a_minutes",
+      "cache::matter-a::v2::Q01"
+    ]
+  },
+  "version_check": {
+    "petition": {
+      "speaker": "Petitioner",
+      "status": "partially paid",
+      "amount": "INR 80,000",
+      "date": "missing",
+      "exact_sentence": "The petitioner says it has received only INR 80,000.",
+      "page": 1,
+      "offset_start": 335
+    },
+    "response_v1": {
+      "speaker": "Respondent (v1 original)",
+      "status": "fully paid",
+      "amount": "INR 480,000",
+      "date": "28 March 2026",
+      "exact_sentence": "It states that INR 480,000 was paid on 28 March 2026.",
+      "page": 1,
+      "offset_start": 307
+    },
+    "response_v2": {
+      "speaker": "Respondent (v2 corrected)",
+      "status": "fully paid",
+      "amount": "INR 480,000",
+      "date": "30 March 2026",
+      "exact_sentence": "It states that INR 480,000 was paid on 30 March 2026.",
+      "page": 1,
+      "offset_start": 307
+    }
+  },
+  "simulated_failure": {
+    "status": "failed_safely",
+    "failed_step": "document_extraction.extract_pdf_pages",
+    "error_type": "FileNotFoundError",
+    "target_file": "data\\matters\\matter-a\\missing_or_corrupt_test.pdf",
+    "user_message": "Could not read the selected PDF. Please verify the file path or re-upload a valid PDF.",
+    "fallback_action": "Returned empty safe state; no stale or other-client data shown."
+  },
+  "growth_analysis": {
+    "first_bottleneck": "BM25/TF-IDF index build and in-memory corpus scan on Python CPU (8 GB RAM) as document count grows.",
+    "would_gpu_help": "No for current lexical BM25, TF-IDF, and small scikit-learn models (bound by CPU/RAM/IO). A GPU would mainly help only if moving to large neural embedding or cross-encoder reranker models."
+  }
+}

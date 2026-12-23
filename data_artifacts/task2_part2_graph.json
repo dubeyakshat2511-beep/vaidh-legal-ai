@@ -1,0 +1,224 @@
+{
+  "curated_doc_ids": [
+    "sc-796c056cd27c4167",
+    "sc-7e4e483983b04ca5",
+    "statute-contract-extract",
+    "sc-6bad088d09bc41c0",
+    "statute-arbitration-extract",
+    "statute-limitation-extract",
+    "sc-012e230ed552c956",
+    "sc-02cb57b113ddae02",
+    "sc-03d72be4fab2889e",
+    "sc-04aa1bcb8d622040",
+    "sc-053834f2b5372087",
+    "sc-05ba6395aafad5d9"
+  ],
+  "graph_nodes": 67,
+  "graph_edges": 68,
+  "chosen_cases": [
+    "Q01",
+    "Q02",
+    "Q09"
+  ],
+  "comparison": [
+    {
+      "query_id": "Q01",
+      "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "document_type": null,
+        "date_from": null,
+        "date_to": "2005-12-31"
+      },
+      "graph_off": {
+        "top_5": [
+          "sc-26aa2adfaf277f30",
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167",
+          "sc-7e4e483983b04ca5",
+          "sc-8fcec41b4f558d04"
+        ],
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.3333
+      },
+      "graph_on": {
+        "top_5": [
+          "sc-26aa2adfaf277f30",
+          "sc-2438a5933b0f5db1",
+          "sc-796c056cd27c4167",
+          "sc-05ba6395aafad5d9",
+          "sc-7e4e483983b04ca5"
+        ],
+        "recall_at_5": 1.0,
+        "mrr_at_5": 0.3333
+      },
+      "paths_examined": [
+        {
+          "path": "sc-796c056cd27c4167 -> SECTION_2 -> sc-05ba6395aafad5d9",
+          "edge_1_support": "on by way of penalty-Indian Contract Act, 1872 (Act IX of 1872), i. 74 --Code of Civil Procedure, 1908 (Act 5 of 1908), s. 2 (12) and O. 20 r. 12(1) (c).  HEADNOTE: By agreement dated March 21, 1949, the plaintiff contracted to sell leasehold r",
+          "edge_2_support": "(i) Crime No.89 and 91 of 2001 under Section 307/420/468 IPC of P.S. Kankhal, Haridwar; (ii) Crime No.135 of 2001 under Section 2/3 U.P. Gangsters and Anti-social Activities (Prevention) Act, P.S. Kankhal, Haridwar; (iii) Crime No.63 of 2001 under S"
+        }
+      ]
+    },
+    {
+      "query_id": "Q02",
+      "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+      "filters": {
+        "court": "Supreme Court of India",
+        "document_type": null,
+        "date_from": null,
+        "date_to": "2005-12-31"
+      },
+      "graph_off": {
+        "top_5": [
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-2438a5933b0f5db1",
+          "sc-8fcec41b4f558d04"
+        ],
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0
+      },
+      "graph_on": {
+        "top_5": [
+          "sc-7e4e483983b04ca5",
+          "sc-26aa2adfaf277f30",
+          "sc-796c056cd27c4167",
+          "sc-05ba6395aafad5d9",
+          "sc-2438a5933b0f5db1"
+        ],
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0
+      },
+      "paths_examined": [
+        {
+          "path": "sc-796c056cd27c4167 -> SECTION_2 -> sc-05ba6395aafad5d9",
+          "edge_1_support": "on by way of penalty-Indian Contract Act, 1872 (Act IX of 1872), i. 74 --Code of Civil Procedure, 1908 (Act 5 of 1908), s. 2 (12) and O. 20 r. 12(1) (c).  HEADNOTE: By agreement dated March 21, 1949, the plaintiff contracted to sell leasehold r",
+          "edge_2_support": "(i) Crime No.89 and 91 of 2001 under Section 307/420/468 IPC of P.S. Kankhal, Haridwar; (ii) Crime No.135 of 2001 under Section 2/3 U.P. Gangsters and Anti-social Activities (Prevention) Act, P.S. Kankhal, Haridwar; (iii) Crime No.63 of 2001 under S"
+        }
+      ]
+    },
+    {
+      "query_id": "Q09",
+      "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+      "filters": {
+        "court": null,
+        "document_type": "statutory_extract",
+        "date_from": null,
+        "date_to": null
+      },
+      "graph_off": {
+        "top_5": [
+          "statute-contract-extract",
+          "statute-arbitration-extract",
+          "statute-limitation-extract"
+        ],
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0
+      },
+      "graph_on": {
+        "top_5": [
+          "statute-contract-extract",
+          "statute-arbitration-extract",
+          "statute-limitation-extract"
+        ],
+        "recall_at_5": 1.0,
+        "mrr_at_5": 1.0
+      },
+      "paths_examined": []
+    }
+  ],
+  "sample_edges": [
+    {
+      "source": "sc-796c056cd27c4167",
+      "relation": "mentions",
+      "target": "SECTION_2",
+      "supporting_text": "on by way of penalty-Indian Contract Act, 1872 (Act IX of 1872), i. 74 --Code of Civil Procedure, 1908 (Act 5 of 1908), s. 2 (12) and O. 20 r. 12(1) (c).  HEADNOTE: By agreement dated March 21, 1949, the plaintiff contracted to sell leasehold r"
+    },
+    {
+      "source": "sc-796c056cd27c4167",
+      "relation": "mentions",
+      "target": "SECTION_74",
+      "supporting_text": "Duty not to enforce the penalty clause but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeitu"
+    },
+    {
+      "source": "sc-7e4e483983b04ca5",
+      "relation": "mentions",
+      "target": "SECTION_74",
+      "supporting_text": "(1) 928 1969 SCC (2) 586  CITATOR INFO: RF 1970 SC1986 (33) F 1973 SC1098 (3,4)  ACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of dep"
+    },
+    {
+      "source": "statute-contract-extract",
+      "relation": "mentions",
+      "target": "SECTION_70",
+      "supporting_text": "be taken into  account.                                                                 1. As to suits by minors under s. 70 in Presidency Small Cause Courts, see the Presidency Small Cause Courts Act, 1882   (15 of 1882), s. 32.  2. See ss. 15"
+    },
+    {
+      "source": "statute-contract-extract",
+      "relation": "mentions",
+      "target": "SECTION_32",
+      "supporting_text": "by minors under s. 70 in Presidency Small Cause Courts, see the Presidency Small Cause Courts Act, 1882   (15 of 1882), s. 32.  2. See ss. 151 and 152, infra.  IndiaCode   30    Illustrations  (a)A contracts to sell and deliver 50 maunds of salt"
+    },
+    {
+      "source": "statute-contract-extract",
+      "relation": "mentions",
+      "target": "SECTION_4",
+      "supporting_text": "liable to pay the whole penalty.                                                             1. Subs. by Act 6 of 1899, s. 4, for the first paragraph of s. 74.  2. Subs. by the A.O. 1937, for \u201cGovernment of India\u201d.  3. Subs. by the A.O. 1950, f"
+    },
+    {
+      "source": "statute-contract-extract",
+      "relation": "mentions",
+      "target": "SECTION_74",
+      "supporting_text": "1. Subs. by Act 6 of 1899, s. 4, for the first paragraph of s. 74.  2. Subs. by the A.O. 1937, for \u201cGovernment of India\u201d.  3. Subs. by the A.O. 1950, for \u201cProvincial Government\u201d.  India"
+    },
+    {
+      "source": "statute-contract-extract",
+      "relation": "mentions",
+      "target": "SECTION_65",
+      "supporting_text": "non-fulfilment of the contract.  [CHAPTER VII.\u2014SALES OF GOODS.] Rep.by the Indian Sale of Goods Act, 1930 (3 of 1930), s. 65.  76.[\u2018Goods\u2019 of defined.] Rep. by s. 65,ibid.  77.[\u2018Sale defined.] Rep. by s. 65,ibid.  78.[Sale how effected.] Rep. b"
+    },
+    {
+      "source": "statute-arbitration-extract",
+      "relation": "mentions",
+      "target": "SECTION_25",
+      "supporting_text": "ement shall include any arbitration rules referred to in that agreement.  (9) Where this Part, other than clause (a) of section 25 or clause (a) of sub-section (2) of section 32,  refers to a claim, it shall also apply to a counterclaim, and where it"
+    },
+    {
+      "source": "statute-arbitration-extract",
+      "relation": "mentions",
+      "target": "SECTION_32",
+      "supporting_text": "red to in that agreement.  (9) Where this Part, other than clause (a) of section 25 or clause (a) of sub-section (2) of section 32,  refers to a claim, it shall also apply to a counterclaim, and where it refers to a defence, it shall also apply  to a"
+    },
+    {
+      "source": "statute-arbitration-extract",
+      "relation": "mentions",
+      "target": "SECTION_3",
+      "supporting_text": "uding  communication through electronic means] which provide a record of the agreement; or    1. Ins. by Act 3 of 2016, s. 3 (w. e. f. 23-10-2015).  IndiaCode   10    (c) an exchange of statements of claim and defence in which the existence of"
+    },
+    {
+      "source": "statute-arbitration-extract",
+      "relation": "mentions",
+      "target": "SECTION_8A",
+      "supporting_text": "ommenced or continued and an arbitral  award made.  STATE AMENDMENT  Jammu and Kashmir and Ladakh (UTs).\u2014  Insertion of section 8A and section 8B.\u2014After section 8, insert the following sections, namely:\u2013  \u201c8A. Power of the court, seized of petitions"
+    },
+    {
+      "source": "statute-arbitration-extract",
+      "relation": "mentions",
+      "target": "SECTION_8B",
+      "supporting_text": "tinued and an arbitral  award made.  STATE AMENDMENT  Jammu and Kashmir and Ladakh (UTs).\u2014  Insertion of section 8A and section 8B.\u2014After section 8, insert the following sections, namely:\u2013  \u201c8A. Power of the court, seized of petitions under sections"
+    },
+    {
+      "source": "statute-arbitration-extract",
+      "relation": "mentions",
+      "target": "SECTION_8",
+      "supporting_text": "tral  award made.  STATE AMENDMENT  Jammu and Kashmir and Ladakh (UTs).\u2014  Insertion of section 8A and section 8B.\u2014After section 8, insert the following sections, namely:\u2013  \u201c8A. Power of the court, seized of petitions under sections 9 or 11 of the Ac"
+    },
+    {
+      "source": "statute-arbitration-extract",
+      "relation": "mentions",
+      "target": "SECTION_4",
+      "supporting_text": "t as well as a clear undertaking of the parties to  abide by the terms of the settlement;    1. Subs. by Act 3 of 2016, s. 4, for sub-section (1) (w. e. f. 23-10-2015).  2. Ins. by s. 4, ibid. (w.e.f. 23-10-2015).  IndiaCode"
+    }
+  ]
+}
