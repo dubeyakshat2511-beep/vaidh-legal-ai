@@ -467,8 +467,12 @@ with tab_versions:
         st.text_area(f"Contents of {chosen}", value=matched.get("text", ""), height=260, key=f"ver_{chosen}")
 
         with tab_judiciary:
-            from src.judiciary_upgrades import build_disputed_issues_matrix, check_precedent_alerts
-            
+          from src.judiciary_upgrades import (
+    build_disputed_issues_matrix,
+    check_precedent_alerts,
+    build_case_chronology,
+    check_statute_cross_references,
+)
 
 #  tab_judiciary 
 with tab_judiciary:  # <- apna tab variable name use karo
@@ -496,3 +500,30 @@ with tab_judiciary:  # <- apna tab variable name use karo
                     st.caption(f"Evidence: {a['snippet']}")
         else:
             st.success(f"No OVERRULES/DISTINGUISHES alerts found for `{doc_id}` in the current graph.")
+
+            st.divider()
+
+    st.subheader("3. Automated Case Chronology (Timeline Builder)")
+    st.caption("Paste text from one or more filings to extract and sort dates locally.")
+    sample_v1 = st.text_area("Response v1 / Filing A text", value="Payment was recorded on 28 March 2026 under invoice #104.")
+    sample_v2 = st.text_area("Response v2 / Filing B text", value="Updated receipt issued on 30 March 2026 revising the payment date.")
+    if st.button("Build Timeline"):
+        df_timeline = build_case_chronology({"filing_v1": sample_v1, "filing_v2": sample_v2})
+        if not df_timeline.empty:
+            st.dataframe(df_timeline, use_container_width=True, hide_index=True)
+        else:
+            st.info("No dates detected in format '28 March 2026'.")
+
+    st.divider()
+
+    st.subheader("4. Statute Cross-Reference Checker (IPC/CrPC/IEA → BNS/BNSS/BSA)")
+    legal_text = st.text_input(
+        "Paste legal text or citation",
+        value="FIR registered under Section 420 IPC and Section 65B Evidence Act.",
+    )
+    if st.button("Check Statute Mapping"):
+        df_statutes = check_statute_cross_references(legal_text)
+        if df_statutes is not None:
+            st.dataframe(df_statutes, use_container_width=True, hide_index=True)
+        else:
+            st.info("No mapped IPC/CrPC/IEA sections found in the starter table.")
