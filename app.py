@@ -105,7 +105,7 @@ if t5_report:
     )
 
 # --- Main Tabs ---
-tab_search, tab_eval, tab_t3, tab_t4, tab_t5, tab_docs, tab_versions = st.tabs([
+tab_search, tab_eval, tab_t3, tab_t4, tab_t5, tab_docs, tab_versions, tab_judiciary = st.tabs([
     "🔍 Search & Citations",
     "📊 Eval & GraphRAG (Task 2)",
     "🤖 Reranker (Task 3)",
@@ -113,6 +113,7 @@ tab_search, tab_eval, tab_t3, tab_t4, tab_t5, tab_docs, tab_versions = st.tabs([
     "🛡️ Dependability (Task 5)",
     "📄 Extracted Docs (Task 1)",
     "🕒 Old Link & Version Check (v1 → v2)",
+    "Judiciary Upgrades"
 ])
 
 # === TAB 1: BM25 Search ===
@@ -464,3 +465,34 @@ with tab_versions:
     matched = next((d for d in extracted_docs if chosen in d.get("file", "")), None)
     if matched:
         st.text_area(f"Contents of {chosen}", value=matched.get("text", ""), height=260, key=f"ver_{chosen}")
+
+        with tab_judiciary:
+            from src.judiciary_upgrades import build_disputed_issues_matrix, check_precedent_alerts
+            
+
+#  tab_judiciary 
+with tab_judiciary:  # <- apna tab variable name use karo
+    st.subheader("1. Disputed-Issues Matrix (Bench Memo View)")
+    st.caption("Built directly on Task 4 deterministic comparison flags (status, amount, date).")
+
+    df_matrix = build_disputed_issues_matrix()
+    if df_matrix is not None:
+        st.dataframe(df_matrix, use_container_width=True, hide_index=True)
+    else:
+        st.warning("data_artifacts/task4_part1_report.json not found. Run python src/task4_part1_compare.py first.")
+
+    st.divider()
+
+    st.subheader("2. Overruled Precedent Alert (GraphRAG Lookup)")
+    st.caption("Checks incoming OVERRULES / DISTINGUISHES / SUPERSEDES edges in your local Knowledge Graph.")
+
+    doc_id = st.text_input("Enter Judgment / Document ID to check", value="sc-796c056cd27c4167")
+    if st.button("Check Precedent Status"):
+        alerts = check_precedent_alerts(doc_id.strip())
+        if alerts:
+            for a in alerts:
+                st.warning(f"Alert: `{doc_id}` was **{a['relation']}** by `{a['source']}`.")
+                if a["snippet"]:
+                    st.caption(f"Evidence: {a['snippet']}")
+        else:
+            st.success(f"No OVERRULES/DISTINGUISHES alerts found for `{doc_id}` in the current graph.")
