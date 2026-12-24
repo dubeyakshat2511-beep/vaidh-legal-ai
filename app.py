@@ -1,3 +1,25 @@
+import streamlit as st
+from src.ui_theme import inject_hologram_css, show_hologram_intro
+
+inject_hologram_css()
+if show_hologram_intro():
+    st.stop()
+
+
+import streamlit.components.v1 as components
+from src.graph_ui import (
+    load_graph,
+    render_interactive_graph,
+    make_relevancy_chart,
+    make_similarity_heatmap,
+)
+
+from src.ui_theme import inject_hologram_css, show_hologram_intro
+
+inject_hologram_css()
+if show_hologram_intro():
+    st.stop()
+
 import json
 import sys
 from pathlib import Path
@@ -213,6 +235,34 @@ with tab_eval:
     else:
         st.info("Run `python src/task2_part2_graph.py` to generate GraphRAG comparison.")
 
+        G = load_graph()
+    if G is None:
+        st.warning("Graph file not found in data_artifacts/. Run task2_part2_graph.py first.")
+    else:
+        col_graph, col_info = st.columns([3, 1.2])
+
+        with col_graph:
+            html = render_interactive_graph(G, height_px=420)
+            components.html(html, height=430, scrolling=False)
+
+        with col_info:
+            st.markdown(f"### {G.number_of_nodes()} Nodes | {G.number_of_edges()} Edges")
+            st.caption(
+                "Interactive Knowledge Graph built from your local legal corpus. "
+                "Drag nodes to inspect connections, scroll to zoom, and hover for degree & type."
+            )
+            top_n = sorted(G.degree(), key=lambda x: x[1], reverse=True)[:5]
+            st.markdown("**Most Connected Nodes:**")
+            for name, deg in top_n:
+                st.write(f"- `{name}` ({deg})")
+
+        col_line, col_heat = st.columns(2)
+        with col_line:
+            st.plotly_chart(make_relevancy_chart(), use_container_width=True)
+        with col_heat:
+            st.plotly_chart(make_similarity_heatmap(G), use_container_width=True)
+
+       
 # === TAB 3: Task 3 Reranker ===
 with tab_t3:
     st.subheader("Task 3 — Reranker Training, Ablation & Public Evaluation")
